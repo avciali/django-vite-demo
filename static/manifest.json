@@ -1,0 +1,24 @@
+{
+  "_chunk-D9-fqq9M.js": {
+    "file": "assets/chunk-D9-fqq9M.js",
+    "name": "chunk"
+  },
+  "assets/js/hello.jsx": {
+    "file": "js/hello-bundle.js",
+    "name": "hello",
+    "src": "assets/js/hello.jsx",
+    "isEntry": true,
+    "imports": [
+      "_chunk-D9-fqq9M.js"
+    ]
+  },
+  "assets/js/index.js": {
+    "file": "js/index-bundle.js",
+    "name": "index",
+    "src": "assets/js/index.js",
+    "isEntry": true,
+    "imports": [
+      "_chunk-D9-fqq9M.js"
+    ]
+  }
+}

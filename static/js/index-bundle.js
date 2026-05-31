@@ -1,0 +1,1 @@
+import{t as e}from"../assets/chunk-D9-fqq9M.js";var t=e((()=>{function e(){let e=document.createElement(`div`);return e.innerHTML=`Hello Vite :>`,e}document.body.appendChild(e())}));export default t();
